@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rite Rug CRM - TSR for Salesperson by Customer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
+<style>
+  :root {
+    --surface-2: #ffffff;
+    --surface-1: #f7f6f4;
+    --text-primary: #1a1a18;
+    --text-secondary: #5f5e5a;
+    --text-muted: #8a8984;
+    --border: #e5e3de;
+    --radius: 8px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f0efe9;
+    margin: 0;
+    padding: 24px;
+    color: var(--text-primary);
+  }
+  .app {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: var(--surface-2);
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  select, input, button {
+    font-family: inherit;
+    font-size: 13px;
+    height: 34px;
+    border-radius: var(--radius);
+    border: 0.5px solid var(--border);
+    background: #fff;
+    padding: 0 10px;
+    color: var(--text-primary);
+  }
+  button { cursor: pointer; }
+  button:hover { background: var(--surface-1); }
+  table { border-collapse: collapse; font-size: 12px; width: 100%; }
+  h1 { font-size: 22px; font-weight: 500; margin: 0 0 4px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; border-bottom: 0.5px solid var(--border);">
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <div style="width: 30px; height: 30px; border-radius: 6px; background: #A32D2D; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500;">RR</div>
+      <span style="font-size: 15px; font-weight: 500; color: #A32D2D;">Rite Rug<span style="color: var(--text-secondary); font-weight: 400;"> CRM</span></span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <div style="position: relative;"><i class="ti ti-menu-2" style="font-size: 18px; color: var(--text-secondary);"></i><span style="position: absolute; top: -6px; right: -8px; background: #E24B4A; color: #fff; font-size: 9px; border-radius: 8px; padding: 1px 4px;">2</span></div>
+      <i class="ti ti-edit" style="font-size: 18px; color: var(--text-secondary);"></i>
+      <div style="width: 26px; height: 26px; border-radius: 50%; background: var(--text-secondary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 11px;">NK</div>
+      <span style="font-size: 13px; color: var(--text-primary);">Nick Kelleher</span>
+    </div>
+  </div>
+
+  <div style="display: flex;">
+    <div style="width: 168px; flex-shrink: 0; border-right: 0.5px solid var(--border); padding: 16px 0;">
+      <div style="padding: 0 16px 4px; font-size: 11px; color: var(--text-muted); font-weight: 500;">matching</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-git-branch" style="font-size:16px"></i>match queue</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-map" style="font-size:16px"></i>data mapping</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-star" style="font-size:16px"></i>enrichment</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-map-pin" style="font-size:16px"></i>regions</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-building" style="font-size:16px"></i>markets</div>
+      <div style="padding: 14px 16px 4px; font-size: 11px; color: var(--text-muted); font-weight: 500;">reports</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: #A32D2D; background: #FCEBEB; display: flex; align-items: center; gap: 8px; border-left: 2px solid #A32D2D;"><i class="ti ti-report" style="font-size:16px"></i>reports</div>
+      <div style="padding: 14px 16px 4px; font-size: 11px; color: var(--text-muted); font-weight: 500;">admin</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-refresh" style="font-size:16px"></i>sync status</div>
+      <div style="padding: 6px 16px; font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><i class="ti ti-users" style="font-size:16px"></i>users</div>
+    </div>
+
+    <div style="flex: 1; padding: 20px 24px; min-width: 0;">
+      <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 10px;">reports / <span style="color: var(--text-primary); font-weight: 500;">tsr by salesperson</span></div>
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px;">
+        <div>
+          <h1>TSR for salesperson by customer</h1>
+          <p style="font-size: 13px; color: var(--text-secondary); margin: 0;">2026 invoicing, grouped by PM territory. Toggle the flame to add a customer to the hot list.</p>
+        </div>
+        <button style="display: flex; align-items: center; gap: 6px; white-space: nowrap;"><i class="ti ti-download" style="font-size:16px"></i>export excel</button>
+      </div>
+
+      <div style="display: flex; gap: 20px; align-items: flex-end; margin-bottom: 14px;">
+        <div>
+          <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 4px;">salesperson</div>
+          <select style="width: 190px;"><option>Brian Meyers - all</option></select>
+        </div>
+        <div>
+          <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 4px;">year</div>
+          <select style="width: 100px;"><option>2026</option></select>
+        </div>
+        <div style="flex: 1; max-width: 260px;">
+          <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 4px;">search</div>
+          <input type="text" placeholder="customer or PM" style="width: 100%;" />
+        </div>
+      </div>
+
+      <div id="summary" style="font-size: 12px; color: var(--text-secondary); margin-bottom: 8px;"></div>
+
+      <div style="overflow-x: auto; border: 0.5px solid var(--border); border-radius: var(--radius);">
+        <table id="tsr-table" style="min-width: 1300px;"></table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var months = ["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
+  var groups = [
+    { pm: "Dayton PM - 47", total: 1139, pct: 45, rows: [
+      ["The Landing", 1139, 45, [0,0,1139,0,0,0,0,0,0,0,0,0], [0,0,45,0,0,0,0,0,0,0,0,0]]
+    ]},
+    { pm: "Raleigh PM - 94", total: 1965506, pct: 26, rows: [
+      ["Preiss/TPCO - 1505 Signature",464044,25,[0,0,0,127359,116807,182806,37072,0,0,0,0,0],[0,0,0,28,26,22,25,0,0,0,0,0]],
+      ["Bell - Greens at Centennial Campus",194635,27,[18929,34312,19274,32020,31685,39304,19111,0,0,0,0,0],[27,26,29,27,27,24,29,0,0,0,0,0]],
+      ["Vetra Forest Hills - Asset",143749,23,[0,2503,36697,17712,9939,56343,20555,0,0,0,0,0],[0,17,23,28,28,21,21,0,0,0,0,0]],
+      ["Parkstone at Knightdale Apts - Grey",84098,30,[6039,6213,10940,15355,29996,13420,2135,0,0,0,0,0],[28,28,29,32,32,29,21,0,0,0,0,0]],
+      ["CIP Construction - Hidden Creek",83476,27,[18095,7205,5373,7727,18837,13434,12805,0,0,0,0,0],[28,28,24,27,27,27,29,0,0,0,0,0]],
+      ["Reserve at White Oak",83254,26,[9587,0,17261,20818,10188,10493,14906,0,0,0,0,0],[27,0,27,26,26,23,26,0,0,0,0,0]],
+      ["501 Towns",56275,24,[20645,35630,0,0,0,0,0,0,0,0,0,0],[27,22,0,0,0,0,0,0,0,0,0,0]],
+      ["Avenues at RTP",47156,27,[6701,0,3164,7918,7317,16295,5761,0,0,0,0,0],[29,0,28,26,28,26,29,0,0,0,0,0]],
+      ["The Villages at Pecan Grove",35581,30,[0,0,0,1048,9461,16961,8111,0,0,0,0,0],[0,0,0,25,27,29,38,0,0,0,0,0]],
+      ["Aldon at Powell and Broad",35467,25,[2203,5888,4813,4629,1164,7672,9097,0,0,0,0,0],[23,24,28,22,21,29,23,0,0,0,0,0]],
+      ["Villages at McCullers Walk",32331,27,[0,0,0,0,8473,18327,5531,0,0,0,0,0],[0,0,0,0,26,28,28,0,0,0,0,0]],
+      ["Bell Preston Reserve",29404,26,[7655,4399,14737,2612,0,0,0,0,0,0,0,0],[30,22,26,20,0,0,0,0,0,0,0,0]],
+      ["Lodge at Southpoint - WB",28527,20,[0,7626,3294,2050,4158,6698,4701,0,0,0,0,0],[0,21,19,20,19,21,20,0,0,0,0,0]],
+      ["Exchange at Holly Springs",27141,22,[2423,2616,5946,3581,1727,9336,1514,0,0,0,0,0],[23,20,21,26,21,20,21,0,0,0,0,0]],
+      ["Bluffs at Walnut Creek",26980,31,[0,0,0,13218,13762,0,0,0,0,0,0,0],[0,0,0,30,32,0,0,0,0,0,0,0]],
+      ["Poplar Place - 94",25604,28,[0,0,5618,4544,13040,2402,0,0,0,0,0,0],[0,0,27,28,28,30,0,0,0,0,0,0]],
+      ["Jamison at Brier Creek",25088,25,[0,1953,5399,1865,7847,7671,353,0,0,0,0,0],[0,19,24,20,26,27,21,0,0,0,0,0]],
+      ["Park and Market",25039,24,[3560,1652,17768,2059,0,0,0,0,0,0,0,0],[20,23,26,18,0,0,0,0,0,0,0,0]],
+      ["Bell Apex",24677,31,[8516,1758,14402,0,0,0,0,0,0,0,0,0],[32,22,32,0,0,0,0,0,0,0,0,0]],
+      ["Ashbrook Apts",24291,29,[0,2834,1929,0,0,19529,0,0,0,0,0,0],[0,31,19,0,0,30,0,0,0,0,0,0]],
+      ["Villages at Raleigh Beach",24210,26,[8559,6804,4052,4795,0,0,0,0,0,0,0,0],[25,28,29,23,0,0,0,0,0,0,0,0]],
+      ["Windsor Falls",22606,31,[1589,4892,14362,1763,0,0,0,0,0,0,0,0],[23,40,30,21,0,0,0,0,0,0,0,0]],
+      ["Villages at Westford",22074,29,[2549,1098,1192,1865,5414,4592,5365,0,0,0,0,0],[29,28,27,29,31,29,27,0,0,0,0,0]],
+      ["Park and Market Apts",22042,28,[0,0,0,4167,13891,1287,2697,0,0,0,0,0],[0,0,0,25,32,20,20,0,0,0,0,0]],
+      ["The Villages at Raleigh Beach",21164,21,[0,0,0,5272,2696,8770,4426,0,0,0,0,0],[0,0,0,22,22,21,20,0,0,0,0,0]],
+      ["Preston Reserve",20180,26,[0,0,0,0,3834,6451,9895,0,0,0,0,0],[0,0,0,0,24,21,30,0,0,0,0,0]],
+      ["The Villages at McCullers Walk",19532,27,[4475,4209,10708,141,0,0,0,0,0,0,0,0],[25,23,30,22,0,0,0,0,0,0,0,0]],
+      ["Sharp Discovery Way LLC",18926,29,[3753,10596,4576,0,0,0,0,0,0,0,0,0],[29,29,27,0,0,0,0,0,0,0,0,0]],
+      ["The Ashton",18333,31,[1189,2177,3516,5704,2087,2826,835,0,0,0,0,0],[29,33,35,31,26,29,27,0,0,0,0,0]],
+      ["616 at the Village",17644,24,[2973,793,5109,2608,2322,3839,0,0,0,0,0,0],[25,24,27,19,21,23,0,0,0,0,0,0]],
+      ["Berkshire Park - WB",16334,26,[0,4845,5000,2089,3602,798,0,0,0,0,0,0],[0,28,28,27,20,36,0,0,0,0,0,0]],
+      ["Hawthorne Davis Park - Hawthorne",16048,26,[637,1420,2165,1749,1512,4619,3947,0,0,0,0,0],[26,26,25,29,28,25,27,0,0,0,0,0]],
+      ["The Retreat at Fuquay-Varina - Hawthorne",15745,28,[4554,2594,2382,1037,2468,1641,1068,0,0,0,0,0],[36,25,25,25,25,26,25,0,0,0,0,0]],
+      ["Sanctuary at Powell Place",15609,29,[0,0,0,2876,5195,548,6989,0,0,0,0,0],[0,0,0,29,28,29,29,0,0,0,0,0]],
+      ["Procraft Restoration Group",15206,29,[217,1563,0,3615,9811,0,0,0,0,0,0,0],[47,34,0,29,30,0,0,0,0,0,0,0]],
+      ["View at Legacy Oaks",12924,27,[1420,4327,0,1820,3242,0,2114,0,0,0,0,0],[25,25,0,23,27,0,23,0,0,0,0,0]],
+      ["Brea Wendell Falls",9944,22,[1150,3373,3344,2077,0,0,0,0,0,0,0,0],[21,21,22,22,0,0,0,0,0,0,0,0]],
+      ["501 Town - Asset",9177,30,[9177,0,0,0,0,0,0,0,0,0,0,0],[30,0,0,0,0,0,0,0,0,0,0,0]],
+      ["Bluebird on Seventy",9018,21,[3101,395,1649,495,679,666,2033,0,0,0,0,0],[21,21,21,22,21,21,21,0,0,0,0,0]],
+      ["Villages at Pecan Grove",8829,25,[1174,3487,1163,3005,0,0,0,0,0,0,0,0],[21,24,22,28,0,0,0,0,0,0,0,0]],
+      ["The Greens at Centennial Campus",8731,30,[4781,125,746,100,1314,1288,377,0,0,0,0,0],[32,19,51,25,21,21,44,0,0,0,0,0]],
+      ["Elevate White Oak",8601,33,[1465,913,0,2984,0,1691,1548,0,0,0,0,0],[31,64,0,31,0,32,20,0,0,0,0,0]],
+      ["Signature 1505",8404,29,[0,0,0,0,0,0,8404,0,0,0,0,0],[0,0,0,0,0,0,29,0,0,0,0,0]],
+      ["Hudson 5401 Apts",7524,27,[0,0,0,4404,0,3121,0,0,0,0,0,0],[0,0,0,27,0,30,0,0,0,0,0,0]],
+      ["Conclave Glenwood Apts",6726,32,[0,3675,0,373,1250,0,1428,0,0,0,0,0],[0,36,0,26,27,0,26,0,0,0,0,0]],
+      ["Preiss/TPCO - Valentine Commons",6254,100,[0,0,6254,0,0,0,0,0,0,0,0,0],[0,0,100,0,0,0,0,0,0,0,0,0]],
+      ["Brea Wendell",6058,25,[0,0,0,0,2045,1485,2529,0,0,0,0,0],[0,0,0,0,24,21,28,0,0,0,0,0]],
+      ["TXO Restoration LLC - 94",6021,40,[0,0,0,5371,200,0,450,0,0,0,0,0],[0,0,0,42,38,0,17,0,0,0,0,0]],
+      ["Madison Wakefield",5733,26,[521,560,283,783,1696,560,1330,0,0,0,0,0],[26,26,25,31,26,25,25,0,0,0,0,0]],
+      ["Mordecai on Clover",5504,28,[0,100,1536,2346,768,755,0,0,0,0,0,0],[0,25,28,29,25,27,0,0,0,0,0,0]],
+      ["Meridian at Broad Street Market - Hawth",5415,26,[457,0,317,0,1815,2826,0,0,0,0,0,0],[25,0,40,0,27,23,0,0,0,0,0,0]],
+      ["Dave Smith",4623,32,[0,0,0,0,0,4623,0,0,0,0,0,0],[0,0,0,0,0,32,0,0,0,0,0,0]],
+      ["Wheels 4 Hope",4474,27,[0,0,0,0,0,4474,0,0,0,0,0,0],[0,0,0,0,0,27,0,0,0,0,0,0]],
+      ["Duraleigh Woods - Greystar",4082,18,[2065,0,1794,223,0,0,0,0,0,0,0,0],[14,0,22,27,0,0,0,0,0,0,0,0]],
+      ["Advenir at Varina Oaks",4053,31,[0,2893,0,870,291,0,0,0,0,0,0,0],[0,33,0,25,25,0,0,0,0,0,0,0]],
+      ["Crestview at Apex",3703,22,[0,0,0,0,477,1583,1643,0,0,0,0,0],[0,0,0,0,27,22,21,0,0,0,0,0]],
+      ["The Landing",3536,22,[0,0,0,0,3536,0,0,0,0,0,0,0],[0,0,0,0,22,0,0,0,0,0,0,0]],
+      ["1105 Flats at North Hills",3348,33,[0,0,0,1554,1403,0,390,0,0,0,0,0],[0,0,0,28,37,0,37,0,0,0,0,0]],
+      ["Bell Jones Franklin",3342,29,[378,0,0,892,2072,0,0,0,0,0,0,0],[59,0,0,25,25,0,0,0,0,0,0,0]],
+      ["Hyde Park - WB",3051,25,[0,0,0,0,0,1268,1783,0,0,0,0,0],[0,0,0,0,0,21,28,0,0,0,0,0]],
+      ["Bradford Place",2889,23,[0,0,0,0,0,0,2889,0,0,0,0,0],[0,0,0,0,0,0,23,0,0,0,0,0]],
+      ["The Village at Cliffdale",2708,33,[0,0,0,2708,0,0,0,0,0,0,0,0],[0,0,0,33,0,0,0,0,0,0,0,0]],
+      ["Bridgeport - Greystar",1942,16,[0,1942,0,0,0,0,0,0,0,0,0,0],[0,16,0,0,0,0,0,0,0,0,0,0]],
+      ["Aria North Hills",1889,23,[1889,0,0,0,0,0,0,0,0,0,0,0],[23,0,0,0,0,0,0,0,0,0,0,0]],
+      ["Hidden Creek Apts",1785,28,[0,379,749,261,398,0,0,0,0,0,0,0],[0,24,27,31,32,0,0,0,0,0,0,0]],
+      ["Meridian at Ten Ten - Hawthorne",1653,26,[1653,0,0,0,0,0,0,0,0,0,0,0],[26,0,0,0,0,0,0,0,0,0,0,0]],
+      ["Heather Crowley",1573,31,[0,0,1573,0,0,0,0,0,0,0,0,0],[0,0,31,0,0,0,0,0,0,0,0,0]],
+      ["Bainbridge Cary",1404,30,[0,0,0,0,0,1404,0,0,0,0,0,0],[0,0,0,0,0,30,0,0,0,0,0,0]],
+      ["Bailey, Tamara",1394,26,[0,1394,0,0,0,0,0,0,0,0,0,0],[0,26,0,0,0,0,0,0,0,0,0,0]],
+      ["Geerhouse",1343,24,[793,100,250,200,0,0,0,0,0,0,0,0],[18,25,40,25,0,0,0,0,0,0,0,0]],
+      ["Geerhouse Apts",1233,31,[0,0,0,0,200,1033,0,0,0,0,0,0],[0,0,0,0,38,30,0,0,0,0,0,0]],
+      ["Elevate Riverview",1034,22,[0,0,0,0,0,671,363,0,0,0,0,0],[0,0,0,0,0,21,22,0,0,0,0,0]],
+      ["Meridian at Rogers Branch - Hawthorne",996,25,[996,0,0,0,0,0,0,0,0,0,0,0],[25,0,0,0,0,0,0,0,0,0,0,0]],
+      ["Hawthorne Davis Park",858,25,[0,0,0,0,0,533,325,0,0,0,0,0],[0,0,0,0,0,24,26,0,0,0,0,0]],
+      ["The Acorn on Person Street",470,39,[100,100,0,0,170,100,0,0,0,0,0,0],[25,25,0,0,63,25,0,0,0,0,0,0]],
+      ["Ashbrook Apartments",323,34,[0,0,0,323,0,0,0,0,0,0,0,0],[0,0,0,34,0,0,0,0,0,0,0,0]],
+      ["Hawthorne at Parkside - Hawthorne",300,42,[0,0,300,0,0,0,0,0,0,0,0,0],[0,0,42,0,0,0,0,0,0,0,0,0]],
+      ["Kelly, Marty",95,21,[0,0,0,95,0,0,0,0,0,0,0,0],[0,0,0,21,0,0,0,0,0,0,0,0]],
+      ["Shannon Meyers",72,16,[0,0,72,0,0,0,0,0,0,0,0,0],[0,0,16,0,0,0,0,0,0,0,0,0]]
+    ]}
+  ];
+  var grandTotal = 1966645, grandPct = 26;
+  var fmt = function(n){ return "$" + Math.round(n).toLocaleString(); };
+  var cell = function(amt, pct){
+    if(amt === 0) return '<td style="padding:6px 8px; text-align:right; color:var(--text-muted); border-bottom:0.5px solid var(--border);">-</td>';
+    return '<td style="padding:6px 8px; text-align:right; border-bottom:0.5px solid var(--border);"><div>'+fmt(amt)+'</div><div style="font-size:10px; color:var(--text-muted);">'+pct+'%</div></td>';
+  };
+  var assignedCell = function(rowKey){
+    if(rowKey % 5 === 0){
+      return '<td style="padding:6px 8px; border-bottom:0.5px solid var(--border); white-space:nowrap;">' +
+        '<button style="display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:14px; border:1px solid #EF9F27; background:#fff; color:#854F0B; font-size:11px; height:auto;">' +
+        '<i class="ti ti-flame" style="font-size:13px; color:#EF9F27;"></i>assign + hot list</button></td>';
+    }
+    return '<td style="padding:6px 8px; border-bottom:0.5px solid var(--border); white-space:nowrap;">' +
+      '<div>Brian Meyers</div>' +
+      '<div style="font-size:11px;"><span style="color:var(--text-muted); cursor:pointer;">Clear</span>' +
+      '<span style="color:var(--text-muted); margin:0 4px;">|</span>' +
+      '<span style="color:#E24B4A; cursor:pointer;">Change</span></div>' +
+      '</td>';
+  };
+  var hotCell = function(rowKey){
+    if(rowKey % 5 === 0){
+      return '<td style="padding:6px 8px; text-align:center; border-bottom:0.5px solid var(--border);">' +
+        '<button class="hot-toggle" data-row="'+rowKey+'" style="width:26px; height:26px; padding:0; border-radius:6px; border:0.5px solid var(--border); background:#fff; display:inline-flex; align-items:center; justify-content:center;" aria-label="Toggle hot list">' +
+        '<i class="ti ti-flame" style="font-size:15px; color:var(--text-muted);"></i></button></td>';
+    }
+    return '<td style="padding:6px 8px; text-align:center; border-bottom:0.5px solid var(--border);">' +
+      '<button class="hot-toggle" data-row="'+rowKey+'" style="width:26px; height:26px; padding:0; border-radius:6px; border:none; background:#A32D2D; display:inline-flex; align-items:center; justify-content:center;" aria-label="Toggle hot list">' +
+      '<i class="ti ti-flame" style="font-size:15px; color:#fff;"></i></button></td>';
+  };
+  var thead = '<thead><tr style="background:var(--surface-1);">' +
+    '<th style="position:sticky; left:0; background:var(--surface-1); text-align:left; padding:8px; font-size:11px; color:var(--text-muted); font-weight:500; border-bottom:0.5px solid var(--border); z-index:1;">customer</th>' +
+    '<th style="text-align:left; padding:8px; font-size:11px; color:var(--text-muted); font-weight:500; border-bottom:0.5px solid var(--border);">assigned to</th>' +
+    '<th style="text-align:right; padding:8px; font-size:11px; color:var(--text-muted); font-weight:500; border-bottom:0.5px solid var(--border);">total</th>' +
+    months.map(function(m){ return '<th style="text-align:right; padding:8px; font-size:11px; color:var(--text-muted); font-weight:500; border-bottom:0.5px solid var(--border);">'+m+'</th>'; }).join('') +
+    '<th style="text-align:center; padding:8px; font-size:11px; color:var(--text-muted); font-weight:500; border-bottom:0.5px solid var(--border);">hot list</th>' +
+    '</tr></thead>';
+  var rowsHtml = '';
+  var totalCustomers = 0, totalWithActivity = 0, rowKey = 0;
+  groups.forEach(function(g){
+    totalCustomers += g.rows.length;
+    rowsHtml += '<tr><td colspan="16" style="padding:8px; background:var(--surface-1); font-weight:500; border-bottom:0.5px solid var(--border);">'+g.pm+'</td></tr>';
+    g.rows.forEach(function(r){
+      if(r[1] > 0) totalWithActivity++;
+      rowKey++;
+      rowsHtml += '<tr>' +
+        '<td style="position:sticky; left:0; background:var(--surface-2); padding:6px 8px; border-bottom:0.5px solid var(--border); white-space:nowrap;">'+r[0]+'</td>' +
+        assignedCell(rowKey) +
+        '<td style="text-align:right; padding:6px 8px; font-weight:500; border-bottom:0.5px solid var(--border); white-space:nowrap;">'+fmt(r[1])+' <span style="font-size:10px; color:var(--text-muted); font-weight:400;">'+r[2]+'%</span></td>' +
+        r[3].map(function(amt,i){ return cell(amt, r[4][i]); }).join('') +
+        hotCell(rowKey) +
+        '</tr>';
+    });
+    rowsHtml += '<tr style="background:var(--surface-1);"><td style="position:sticky; left:0; background:var(--surface-1); padding:6px 8px; font-weight:500; border-bottom:0.5px solid var(--border);">subtotal</td>' +
+      '<td style="border-bottom:0.5px solid var(--border);"></td>' +
+      '<td style="text-align:right; padding:6px 8px; font-weight:500; border-bottom:0.5px solid var(--border);">'+fmt(g.total)+' <span style="font-size:10px; color:var(--text-muted); font-weight:400;">'+g.pct+'%</span></td>' +
+      months.map(function(){ return '<td style="border-bottom:0.5px solid var(--border);"></td>'; }).join('') +
+      '<td style="border-bottom:0.5px solid var(--border);"></td>' +
+      '</tr>';
+  });
+  rowsHtml += '<tr style="background:var(--surface-1);"><td style="position:sticky; left:0; background:var(--surface-1); padding:8px; font-weight:500;">grand total</td>' +
+    '<td></td>' +
+    '<td style="text-align:right; padding:8px; font-weight:500;">'+fmt(grandTotal)+' <span style="font-size:10px; color:var(--text-muted); font-weight:400;">'+grandPct+'%</span></td>' +
+    months.map(function(){ return '<td></td>'; }).join('') + '<td></td></tr>';
+  var table = document.getElementById('tsr-table');
+  table.innerHTML = thead + '<tbody>' + rowsHtml + '</tbody>';
+  document.getElementById('summary').textContent = totalCustomers + ' customers across 2 PM territories \u00b7 ' + totalWithActivity + ' with invoicing in this window';
+  table.querySelectorAll('.hot-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === '1';
+      btn.setAttribute('data-active', active ? '0' : '1');
+      btn.style.background = active ? '#A32D2D' : '#71241f';
+    });
+  });
+})();
+</script>
+</body>
+</html>
